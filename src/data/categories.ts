@@ -9,7 +9,6 @@ import {
   CookingPot,
   Salad,
   Wheat,
-  Croissant,
 } from "lucide-react";
 
 export const categories = [
