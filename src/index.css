@@ -1282,7 +1282,7 @@ body::after {
   display: flex;
   align-items: center;
   justify-content: center;
-  animation: rickshaw-arrive 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation: rickshaw-arrive 2.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
 .splash-art img {
