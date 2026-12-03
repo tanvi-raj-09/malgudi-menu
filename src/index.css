@@ -1341,13 +1341,13 @@ body::after {
   }
 
   .splash-art img {
-    width: 100%;
+    width: 85%;
     max-height: 85vh;
     object-fit: contain;
   }
 
   .splash-checkerboard {
-    height: 13px;
+    height: 20px;
     background-size: 22px 22px;
   }
 }
