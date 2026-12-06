@@ -48,9 +48,11 @@ export default function MenuItem({ item }: Props) {
           </p>
         )}
 
-        <span className="menu-item-price">
-          ₹{item.price}
-        </span>
+        {item.price !== undefined && (
+          <span className="menu-item-price">
+            ₹{item.price}
+          </span>
+        )}
 
         <span className="menu-item-action">
           {isAdded ? (

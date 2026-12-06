@@ -13,7 +13,7 @@ export const menuCategories: MenuCategory[] = [
         name: "Idli",
         items: [
           { id: "idli-2pcs", name: "Idli (2 pcs)", price: 40 },
-          { id: "idli-sambar", name: "Idli Sambar (Dipped)", price: 50 },
+          { id: "idli-sambar", name: "Idli Sambar (Dipped, 2 pieces)", price: 50 },
           { id: "ghee-podi-idli", name: "Ghee Podi Idli (2 pcs)", price: 90 },
           { id: "fried-idli", name: "Fried Idli", price: 80, bestseller: true },
           { id: "butter-fried-idli", name: "Butter Fried Idli", price: 100 },
@@ -24,10 +24,10 @@ export const menuCategories: MenuCategory[] = [
         id: "vada",
         name: "Vada",
         items: [
-          { id: "medu-vada", name: "Medu Vada", price: 60 },
+          { id: "medu-vada", name: "Medu Vada (2 pieces)", price: 60 },
           {
             id: "sambhar-vada",
-            name: "Sambhar Vada",
+            name: "Sambhar Vada (2 pieces)",
             price: 70,
             bestseller: true,
           },
@@ -52,12 +52,14 @@ export const menuCategories: MenuCategory[] = [
             name: "Idli Vada Combo",
             price: 60,
             bestseller: true,
+            details: "1 piece Idli & 1 Vada",
           },
           {
             id: "idli-dosa-combo",
             name: "Idli Dosa Combo",
             price: 70,
             bestseller: true,
+            details: "1 piece Idli & Masala Dosa",
           },
           {
             id: "breakfast-combo-2",
@@ -278,6 +280,8 @@ export const menuCategories: MenuCategory[] = [
           },
           { id: "veg-fried-rice", name: "Veg Fried Rice", price: 159 },
           { id: "schezwan-rice", name: "Schezwan Rice", price: 199 },
+          { id: "chole-rice", name: "Chole Rice", price: 70 },
+          { id: "rajma-rice", name: "Rajma Rice", price: 70 },
         ],
       },
     ],
@@ -298,6 +302,7 @@ export const menuCategories: MenuCategory[] = [
           { id: "aloo-paratha", name: "Aloo Paratha", price: 80 },
           { id: "pyaaz-paratha", name: "Pyaaz Paratha", price: 80 },
           { id: "chole-bhature", name: "Chole Bhature", price: 100 },
+          { id: "podi-korma", name: "Podi Korma", price: 70 },
         ],
       },
       {
@@ -320,7 +325,11 @@ export const menuCategories: MenuCategory[] = [
     items: [
       { id: "tea", name: "Tea", price: 20 },
       { id: "coffee", name: "Coffee", price: 30 },
+      { id: "filter-coffee", name: "Filter Coffee", price: 40 },
+      { id: "cold-coffee", name: "Cold Coffee", price: 100 },
       { id: "butter-milk", name: "Butter Milk", price: 50 },
+      { id: "lassi", name: "Lassi" },
+      { id: "water-bottle", name: "Water Bottle" },
     ],
   },
 
@@ -373,8 +382,6 @@ export const menuCategories: MenuCategory[] = [
             price: 50,
             details: "2 Roti & Sabji",
           },
-          { id: "chole-rice", name: "Chole Rice", price: 70 },
-          { id: "rajma-rice", name: "Rajma Rice", price: 70 },
         ],
       },
       {
@@ -410,6 +417,7 @@ export const menuCategories: MenuCategory[] = [
       { id: "crispy-corn", name: "Crispy Corn", price: 159 },
       { id: "spring-roll", name: "Spring Roll", price: 129 },
       { id: "veg-hakka-noodles", name: "Veg Hakka Noodles", price: 159 },
+      { id: "vegetable-maggi", name: "Vegetable Maggi", price: 80 },
     ],
   },
 

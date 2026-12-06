@@ -19,7 +19,7 @@ export default function OrderPanel() {
 
   const totalPrice = order.reduce(
     (total, entry) =>
-      total + entry.item.price * entry.quantity,
+      total + (entry.item.price ?? 0) * entry.quantity,
     0
   );
 
@@ -73,7 +73,7 @@ export default function OrderPanel() {
                 <article className="order-entry" key={item.id}>
                   <div className="order-entry-info">
                     <h3>{item.name}</h3>
-                    <span>₹{item.price}</span>
+                    {item.price !== undefined && <span>₹{item.price}</span>}
                   </div>
 
                   <div className="order-entry-controls">
